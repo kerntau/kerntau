@@ -10,6 +10,10 @@
 
 <p align="center">
   <sub>
+    <strong>简体中文</strong>
+    &nbsp;·&nbsp;
+    <a href="./README.en.md">English</a>
+    &nbsp;&nbsp;|&nbsp;&nbsp;
     <a href="https://chenv.cn">chenv.cn</a>
     &nbsp;·&nbsp;
     <a href="mailto:kerntau@outlook.com">kerntau@outlook.com</a>
