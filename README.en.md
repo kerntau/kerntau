@@ -19,3 +19,15 @@
     <a href="mailto:kerntau@outlook.com">kerntau@outlook.com</a>
   </sub>
 </p>
+
+<p align="center">
+  <a href="https://github.com/kerntau/monitor">monitor</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kerntau/longapi">longapi</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kerntau/workbuddy-pro">workbuddy-pro</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kerntau/notes">notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/kerntau/Penstroke">Penstroke</a>
+</p>
