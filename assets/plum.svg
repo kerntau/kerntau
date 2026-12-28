@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 310" width="1080" height="310" role="img" aria-labelledby="title desc">
+  <title id="title">疏影横斜</title>
+  <desc id="desc">月下红梅。全栈开发、智能体与安全审计。</desc>
+  <style>
+    .paper{fill:#f8f6f0}.ink{fill:#28282b}.twig{fill:#40383a}.wash{fill:#897775}
+    .sub{fill:#565559}.moon{fill:#efe6d7}.petal{fill:#b93843}.soft{fill:#df7775}
+    @media (prefers-color-scheme:dark){
+      .paper{fill:#15191f}.ink{fill:#f1ece1}.twig{fill:#918684}.wash{fill:#51484b}
+      .sub{fill:#c6c2bc}.moon{fill:#242a31}.petal{fill:#df5961}.soft{fill:#ffaca0}
+    }
+  </style>
+  <defs>
+    <g id="bloom">
+      <path transform="rotate(0) scale(1)" opacity="1" d="M0 1C-6 0-12-8-8-14Q-3-20 1-17C9-20 13-11 8-5Q5-1 0 1Z"/>
+      <path transform="rotate(72) scale(0.93)" opacity="0.86" d="M0 1C-6 0-12-8-8-14Q-3-20 1-17C9-20 13-11 8-5Q5-1 0 1Z"/>
+      <path transform="rotate(143) scale(1.06)" opacity="0.96" d="M0 1C-6 0-12-8-8-14Q-3-20 1-17C9-20 13-11 8-5Q5-1 0 1Z"/>
+      <path transform="rotate(217) scale(0.95)" opacity="0.82" d="M0 1C-6 0-12-8-8-14Q-3-20 1-17C9-20 13-11 8-5Q5-1 0 1Z"/>
+      <path transform="rotate(288) scale(1)" opacity="0.93" d="M0 1C-6 0-12-8-8-14Q-3-20 1-17C9-20 13-11 8-5Q5-1 0 1Z"/>
+      <circle r="4" fill="#982c36"/>
+      <g fill="#f4c27a" stroke="#f9d690" stroke-width=".65">
+        <path transform="rotate(0.0)" d="M0 0L1 -6.4m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(32.7)" d="M0 0L1 -8.4m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(65.5)" d="M0 0L1 -5.9m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(98.2)" d="M0 0L1 -4.5m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(130.9)" d="M0 0L1 -7.4m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(163.6)" d="M0 0L1 -8.0m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(196.4)" d="M0 0L1 -5.0m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(229.1)" d="M0 0L1 -5.2m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(261.8)" d="M0 0L1 -8.1m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(294.5)" d="M0 0L1 -7.2m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+        <path transform="rotate(327.3)" d="M0 0L1 -4.5m-.9 0a.9.9 0 1 0 1.8 0a.9.9 0 1 0-1.8 0"/>
+      </g>
+    </g>
+    <g id="bud">
+      <path class="twig" d="M0 5Q-10 2-6-6L4-7Q9 2 0 5"/>
+      <path fill="currentColor" d="M-5-1C-10-8-3-16 3-11Q10-6 3 0Z"/>
+    </g>
+  </defs>
+  <rect class="paper" width="1080" height="310" rx="10"/>
+  <circle class="moon" cx="805" cy="150" r="119"/>
+  <g class="twig">
+    <path d="M1092 258L1058 245L1045 232L1005 219L989 222L951 205L922 196L894 179L852 176L829 162L796 157L771 143L733 136L719 125L693 121L672 106L699 117L729 120L754 134L780 135L804 149L832 152L859 165L892 167L907 171L944 190L986 197L1011 203L1034 211L1048 211L1094 227Z"/>
+    <path d="M1022 218L1004 195L983 181L972 162L945 146L926 121L907 110L881 78L865 49L865 42L891 82L913 104L933 118L951 141L979 155L990 173L1010 189L1046 213Z"/>
+    <path d="M980 162L967 135L969 107L959 79L960 64L963 78L975 105L973 127L986 163ZM972 109L993 85L999 64L996 87L972 119Z"/>
+    <path d="M946 145L924 141L889 119L866 118L833 103L806 105L775 93L810 101L836 99L869 114L899 117L921 131L940 136Z"/>
+    <path d="M901 101L879 91L853 67L835 63L810 44L836 60L856 63L882 87L899 93ZM884 74L885 57L897 34L888 58L890 81Z"/>
+    <path d="M876 173L835 185L811 185L782 199L758 201L718 219L746 200L776 195L802 181L833 179L849 171Z"/>
+    <path d="M804 182L783 184L762 180L747 182L762 177L786 180L812 179ZM754 200L746 216L730 234L743 216L748 202Z"/>
+    <path d="M772 140L758 125L748 101L734 90L717 61L739 88L752 98L763 122L785 143ZM742 94L715 85L695 67L715 81L735 86Z"/>
+    <path d="M746 133L696 135L670 128L643 129L620 118L580 117L620 114L646 125L675 124L701 130L735 127Z"/>
+    <path d="M706 122L688 105L676 85L661 74L679 83L690 101L718 124ZM643 128L622 137L596 137L620 134L637 125Z"/>
+    <path d="M1083 243L1052 247L1006 242L974 254L949 254L916 268L942 251L970 248L1003 234L1033 233L1056 230Z"/>
+  </g>
+  <path class="wash" d="M1080 240L1044 218L1015 214L1045 222ZM1044 232L992 209L971 204L1012 217ZM937 195L887 172L862 172L891 175ZM956 146L979 165L974 156Z"/>
+  <g class="petal">
+    <use xlink:href="#bloom" transform="translate(1042 216) rotate(-10) scale(1.24)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(1007 204) rotate(24) scale(0.83)"/>
+    <use xlink:href="#bloom" transform="translate(967 154) rotate(-12) scale(1.13)"/>
+    <use xlink:href="#bloom" transform="translate(941 133) rotate(10) scale(0.72)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(974 99) rotate(-6) scale(0.64)"/>
+    <use xlink:href="#bloom" transform="translate(896 93) rotate(23) scale(0.88)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(852 67) rotate(2) scale(0.53)"/>
+    <use xlink:href="#bloom" transform="translate(861 114) rotate(18) scale(0.68)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(923 184) rotate(-16) scale(0.7)"/>
+    <use xlink:href="#bloom" transform="translate(851 171) rotate(8) scale(1.02)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(813 181) rotate(24) scale(0.66)"/>
+    <use xlink:href="#bloom" transform="translate(773 199) rotate(-8) scale(0.8)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(735 213) rotate(9) scale(0.48)"/>
+    <use xlink:href="#bloom" transform="translate(750 107) rotate(23) scale(0.75)"/>
+    <use xlink:href="#bloom" transform="translate(718 125) rotate(-7) scale(0.75)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(660 125) rotate(20) scale(0.49)"/>
+    <use xlink:href="#bloom" transform="translate(622 116) rotate(5) scale(0.67)"/>
+    <use xlink:href="#bloom" transform="translate(994 241) rotate(13) scale(0.75)"/>
+    <use xlink:href="#bloom" class="soft" transform="translate(966 251) rotate(24) scale(0.53)"/>
+  </g>
+  <g color="#bb434d">
+    <use xlink:href="#bud" transform="translate(995 77) rotate(30) scale(0.75)"/>
+    <use xlink:href="#bud" transform="translate(893 40) rotate(34) scale(0.5)"/>
+    <use xlink:href="#bud" transform="translate(866 48) rotate(-21) scale(0.72)"/>
+    <use xlink:href="#bud" transform="translate(814 47) rotate(-55) scale(0.5)"/>
+    <use xlink:href="#bud" transform="translate(786 98) rotate(-70) scale(0.72)"/>
+    <use xlink:href="#bud" transform="translate(718 65) rotate(-35) scale(0.62)"/>
+    <use xlink:href="#bud" transform="translate(698 71) rotate(-50) scale(0.46)"/>
+    <use xlink:href="#bud" transform="translate(670 80) rotate(-36) scale(0.7)"/>
+    <use xlink:href="#bud" transform="translate(587 117) rotate(-85) scale(0.62)"/>
+    <use xlink:href="#bud" transform="translate(600 137) rotate(-73) scale(0.52)"/>
+    <use xlink:href="#bud" transform="translate(748 181) rotate(-90) scale(0.62)"/>
+    <use xlink:href="#bud" transform="translate(731 231) rotate(-135) scale(0.58)"/>
+    <use xlink:href="#bud" transform="translate(914 269) rotate(-118) scale(0.77)"/>
+    <use xlink:href="#bud" transform="translate(934 206) rotate(-150) scale(0.67)"/>
+    <use xlink:href="#bud" transform="translate(683 130) rotate(172) scale(0.55)"/>
+    <use xlink:href="#bud" transform="translate(1002 167) rotate(49) scale(0.6)"/>
+    <use xlink:href="#bud" transform="translate(835 166) rotate(-35) scale(0.7)"/>
+  </g>
+  <path class="soft" d="M694 216q-13 4-12 13 10 1 12-13M641 183q5 10 12 6 1-6-12-6M879 241q-13-4-13 4 8 4 13-4M791 266q-7 8-3 12 6-3 3-12"/>
+  <text class="ink" x="76" y="151" font-family="STKaiti,KaiTi,Kaiti SC,Noto Serif CJK SC,serif" font-size="72" font-weight="500" letter-spacing="9">疏影横斜</text>
+  <g transform="translate(431 124)"><rect x="-17" y="-17" width="34" height="34" rx="6" fill="#b53c40"/><use xlink:href="#bloom" fill="#fff4dc" transform="scale(.69)"/></g>
+  <text class="sub" x="82" y="211" font-family="PingFang SC,Microsoft YaHei,Noto Sans SC,sans-serif" font-size="23" letter-spacing="2">全栈开发　·　智能体　·　安全审计</text>
+</svg>
